@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Workout Reader</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<h1>Support — Workout Reader</h1>
+<p class="dateline">Write to <a href="mailto:andreyd977@gmail.com">andreyd977@gmail.com</a>.
+One person reads it, so give it a day or two.</p>
+
+<p class="lede">Before you write, the three things people run into most.</p>
+
+<h2>“Add to Apple Watch” does nothing</h2>
+
+<p>Scheduling needs an iPhone with a paired Apple Watch — that is where the workouts
+go. Without one, the app can still read and preview a plan, but it has nowhere to
+send it, and it says so on the screen rather than failing quietly. The first time you
+tap the button, iOS asks for permission to schedule workouts; if you declined it
+once, that answer is kept in Settings → Privacy &amp; Security and can be changed
+back.</p>
+
+<h2>The app refuses my file</h2>
+
+<p>It will tell you what it did not understand and where. <code>.workoutplan</code> is
+plain JSON against a
+<a href="https://github.com/adurymanov/workoutplan-format">published schema</a>, so a
+file that fails here fails against the specification too — validating it there usually
+points straight at the problem.</p>
+
+<h2>Where do I get a plan in the first place</h2>
+
+<p>Anyone can write one: a coach, a spreadsheet export, a script. The app also ships a
+skill for Claude Code on its Create tab — install it once and ask for a training week
+in plain language. And the empty state offers a bundled example week if you just want
+to see what the app does.</p>
+
+<h2>Anything else</h2>
+
+<p>Bugs, a plan the app read wrong, a feature that should exist — the same address.
+A copy of the <code>.workoutplan</code> file that caused it helps more than anything
+else you could send.</p>
+
+<nav>
+  <a href="../">Workout Reader</a>
+  <a href="../privacy/">Privacy</a>
+</nav>
+
+</body>
+</html>
